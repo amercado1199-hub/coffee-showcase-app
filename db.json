@@ -1,0 +1,18 @@
+{
+"products": [
+{
+"id": 1,
+"name": "Colombian Roast",
+"description": "Smooth and rich flavor",
+"origin": "Colombia",
+"price": 12
+},
+{
+"id": 2,
+"name": "Ethiopian Blend",
+"description": "Fruity and bright notes",
+"origin": "Ethiopia",
+"price": 14
+}
+]
+}
